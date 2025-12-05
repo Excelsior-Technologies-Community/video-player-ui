@@ -19,10 +19,15 @@ It features **play/pause**, **video timeline control**, and a **draggable progre
 
 ---
 
-![Video Player UI](./src/assets/video%20player1.png)
-![Video Player UI](./src/assets/video%20player2.png)
-![Video Player UI](./src/assets/video%20player3.png)
-![Video Player UI](./src/assets/video%20player4.png)
+<img width="1919" height="1012" alt="video player1" src="https://github.com/user-attachments/assets/4896728f-db71-4d45-84e7-0fcfabe50089" />
+
+<img width="1919" height="1014" alt="video player2" src="https://github.com/user-attachments/assets/6472dc3b-6262-4e76-9506-c79fe5bbcc9d" />
+
+<img width="1912" height="1015" alt="video player3" src="https://github.com/user-attachments/assets/8a91a3ce-6e7f-4101-a777-5f56c683c207" />
+
+<img width="1919" height="1018" alt="video player4" src="https://github.com/user-attachments/assets/7593a6c9-ed8a-43f6-9970-120f96277e22" />
+
+```
 
 ## 📂 Folder Structure
 video-player-ui/
@@ -36,6 +41,7 @@ video-player-ui/
 │   └── main.jsx
 ├── package.json
 └── README.md
+```
 
 ---
 
